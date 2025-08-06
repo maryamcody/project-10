@@ -1,0 +1,46 @@
+
+body {
+    background:radial-gradient( #b4d2d3,#57b8bc,#259faf,#152636,#044553);
+}
+h1{
+    text-decoration: none;
+    text-shadow: 3px 3px 1px #b5d2ee;
+    font-style: oblique;
+}
+P{
+    font-style: oblique;
+}
+li{
+    font-style: oblique;
+
+}
+a:hover{
+    color: beige;
+
+}
+a::before{
+    content:"🤿";
+}
+h2{
+    text-shadow: 3px 3px 1px#99f2f5;
+}
+h3{text-decoration: underline;}
+*{
+    font-style: oblique;
+}
+ul li:hover {
+    color: aliceblue;
+}
+
+p::first-letter{
+font-size: 20px;
+color: #57b8bc;
+}
+h3::first-letter{
+    font-size: 23px;
+    color: #57b8bc;
+}
+FOOTER{
+    text-shadow:2px 2px 1px #99f2f5;
+    font-style: italic;
+}
